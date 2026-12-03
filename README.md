@@ -139,11 +139,11 @@ urlpatterns = [
 
 
 ## SERVER SIDE PROCESSING:
-![alt text](<../Screenshot 2026-12-02 211648.png>)
+![alt text](<Screenshot 2026-12-02 211648.png>)
 
 
 ## HOMEPAGE:
-![alt text](<../myenv/Screenshot 2026-12-02 211343.png>)
+![alt text](<Screenshot 2026-12-02 211343.png>)
 
 
 ## RESULT:
